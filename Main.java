@@ -64,23 +64,24 @@
                if (command.equals("cabin")){
                System.out.println("Don't worry this is not a Hansle and Grettle story. You walk in and a person is sitting on a large chair holding a map that obcures her face. A fire is burining in the chimmine. You sit down in the chair beside theirs and stare into the fireplace. Then look over and see perchance Ms. Dinko! \nThe End");
                } else if (command.equals("beach")){
-               //story
+               command.getcommand("You step onto the beach and feel the soft sand under your feet. The salty ocean breaze fills your hair and smells fresh. You walk down the beach and come across a large rock, and climb on top. In the distance is a small pier. You can take a sit on the ROCK or take a further walk down to the DOCK.");
                   if (command.equals("peir")){
-                     //end
+                     System.out.println("You walk off the beach and onto the old wook pier. much like the bridge it creaks with every step but with a little less cirtenty. At the end of the dock sists a small little boat. A postit sits on the stearing wheel. It says, \"Hop in, I make this just for you.\" You sail off into the water. The boat has a slight rock and the sky turns a light pink as the sun sets below the horizon. Soon stars emerge and fill the sky like a million dimonds. You lay on you back and enjoy the view. \n The End");
                   } else if (command.equals("rock")){
-                     //end
+                     System.out.println("You don't need to go any farther. The rock is welcoming. You sit down and watch the waves crash against the rocks and the sand. You see a small dark spot on the horizin and it moves closer. They leap from the water, indeed they are a pod of whales. A pair of benolulors washes up on sure and you watch them froclic and blow water until they swim off.");
                   }
                }
             }
          } else if (command.equals("cave")){
-            //insert story
+            command.getcommand("You condinuaslly decend further and further into the cave, and it slowly becomes colder. The air is a little damp, but not uncomfurable. Good on you for bringing a cool sweatshit. Every once in a while you take a rest on a rock and look at the intricate cave details like stilagtites. At a certain point the cave branches off. In one direction you see gliming CRYSTALS, and down the other you hear SNORING. Which way will you choose?");
             if (command.equals("crystals")){
-               //end
+               System.out.println("As you step down the path crystals illuminate every angle. Brights blues, radiant reds, and perculiar purples. There is a small holl in the sceling that lets in a drop of light and illimunated the entire room with glowing radience. You are innamered by the crystals and have never seen anything so beutiful in your entire life.");
             } else if (command.equals("snoring")) {
+               command.getcommand("Decending down the path sits a large black bear. He is curled up on the floor and next to him are some fish bones. Now this bear is quite fluffy though. It is worth givng her a HUG or should you RUN?");
                if (command.equals("hug")){
-                  //end
+                  System.out.println("People may conciter this dangerous you know, still you give this beufiful bear a warm embrace. One might call it a brear hug. :D The bear wakes up and hugs you back and licks your face until you are all slobbery. You fall asleep with your new best friend. \nThe End");
                } else if (command.equals("run")){
-                  //end
+                  System.out.println("Danger, danger, danger. You spritn away back to the entrence, buy maybe made a wrong turn. The surroundings are stange and unformilliar. Now is that a man on the other side of the room? He is holding a clipboard and speeks to you. \nI am the cave inspector. \nWhere am I \nI don't know I am just an inspector \nYou die alone in the cave with no company. \nYou got one of two bad endings congrats!");
                }
             }
          }
